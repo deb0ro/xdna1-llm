@@ -1,0 +1,20 @@
+{
+  "results": {
+    "npu+gpu": {
+      "ttft_ms_median": 144.18529999966267,
+      "decode_tok_s_median": 33.38499391935132,
+      "ms_per_position": {
+        "gpu_prefill": 2.099226865484796,
+        "gpu_lm_head": 2.4269014289270023,
+        "npu_decoder": 10.857062857498281
+      }
+    }
+  },
+  "outputs": {
+    "npu+gpu": [
+      "The sky appears blue because of a phenomenon called Rayleigh scattering. This is a process that occurs when sunlight passes through the Earth's atmosphere and interacts with the molecules",
+      "Whispers of the deep,\nOcean's embrace vast and wide,\nPeace in waves.",
+      "One tip for learning to program is to start with a simple language and gradually move to more complex ones. For example, you can start with Python, which is"
+    ]
+  }
+}

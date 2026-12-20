@@ -1,0 +1,20 @@
+{
+  "results": {
+    "npu+gpu": {
+      "ttft_ms_median": 186.52429999201559,
+      "decode_tok_s_median": 18.27430438272834,
+      "ms_per_position": {
+        "gpu_prefill": 2.7249283582986847,
+        "gpu_lm_head": 2.79056999882284,
+        "npu_decoder": 21.481570000261335
+      }
+    }
+  },
+  "outputs": {
+    "npu+gpu": [
+      "The sky appears blue due to a phenomenon called Rayleigh scattering. This is a type of scattering of light by molecules in the Earth's atmosphere. Here's a",
+      "Ocean waves crash,\nendless blue of endless sky,\nseas embrace earth.",
+      "A key tip for learning to program is to start with small, achievable projects. Begin by tackling simple tasks or exercises that reinforce the concepts you are learning. As"
+    ]
+  }
+}

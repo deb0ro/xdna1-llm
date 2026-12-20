@@ -1,0 +1,45 @@
+{
+  "results": {
+    "npu+gpu": {
+      "ttft_ms_median": 315.5738000000383,
+      "decode_tok_s_median": 100.73078167487756,
+      "ms_per_position": {
+        "npu_decoder": 8.362775000001932,
+        "gpu_lm_head": 0.5278984374967877
+      }
+    },
+    "npu+cpu": {
+      "ttft_ms_median": 329.74930000000313,
+      "decode_tok_s_median": 87.80692030924068,
+      "ms_per_position": {
+        "npu_decoder": 8.627971874993534,
+        "cpu_lm_head": 0.9072078124816585
+      }
+    },
+    "cpu": {
+      "ttft_ms_median": 6968.105799999876,
+      "decode_tok_s_median": 4.390513205672284,
+      "ms_per_position": {
+        "cpu_decoder": 181.71206323529532,
+        "cpu_lm_head": 20.06051714285734
+      }
+    }
+  },
+  "outputs": {
+    "npu+gpu": [
+      "The sky is blue because of a process called Rayleigh scattering. This is the phenomenon where light from the sun or stars is scattered by the",
+      "The ocean's gentle lapping waves,\nA soothing melody that lulls the soul.\nIn the vast expanse of the blue",
+      "One tip for learning to program is to practice regularly. The more you practice, the more comfortable you'll become with the syntax"
+    ],
+    "npu+cpu": [
+      "The sky is blue because of a process called Rayleigh scattering. This is the phenomenon where light from the sun or stars is scattered by the",
+      "The ocean's gentle lapping waves,\nA soothing melody that lulls the soul.\nIn the vast expanse of the blue",
+      "One tip for learning to program is to practice regularly. The more you practice, the more comfortable you'll become with the syntax"
+    ],
+    "cpu": [
+      "The sky is blue because of a process called Rayleigh scattering. This is the scattering of light by tiny particles in the atmosphere, specifically nitrogen and oxygen molecules.",
+      "The ocean's ethereal glow,\nA gentle caress on the waves' shore.\nThe sun's gentle touch,\nA soothing balm to",
+      "One tip for learning to program is to practice regularly. The more you practice, the more comfortable you'll become with the syntax and the concepts. Try to write"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+# Python packages the PoC adds to the IRON environment (ironenv), pinned to the
+# versions it was validated with (2026-09-30). numpy and ml_dtypes come with
+# mlir-aie's own install and are left to it.
+safetensors==0.8.0
+tokenizers==0.23.2
+pypdf==6.1.1
+onnx==1.23.0
+onnxruntime-directml==1.24.4
+pytest==9.1.1

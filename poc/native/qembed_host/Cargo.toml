@@ -1,0 +1,19 @@
+[package]
+name = "qembed_host"
+version = "0.1.0"
+edition = "2021"
+description = "Host-side layer work of the NPU embedding engine (qembed.py), native"
+
+[lib]
+name = "qembed_host"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.25", features = ["extension-module", "generate-import-lib"] }
+numpy = "0.25"
+rayon = "1.10"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1

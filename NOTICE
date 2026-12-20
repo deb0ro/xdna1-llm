@@ -1,0 +1,15 @@
+xdna1-llm
+Copyright 2026 Adam Absolon
+
+This project includes code ported from hawkpoint-npu-llm
+(https://github.com/c8dhjp4tyv-bit/hawkpoint-npu-llm), licensed under the
+Apache License v2.0 with LLVM Exceptions; see poc/LICENSE.hawkpoint-npu-llm.
+The ported parts are the single-dispatch decoder design (poc/designs/engine.py,
+poc/designs/qwen_engine.py and the designs derived from them) and the AIE
+kernels in poc/kernels that started from its bf16 engine kernels; files that
+build on it say so in their header.
+
+The toolchain is installed from midhatn/phoenix-sdr-dsp's pinned installer
+(XRT, mlir-aie / IRON, llvm-aie / Peano), each under its own license. Model
+weights are downloaded from Hugging Face under their authors' licenses
+(Apache-2.0 for the Qwen2.5 / Qwen3 / SmolLM2 checkpoints used).

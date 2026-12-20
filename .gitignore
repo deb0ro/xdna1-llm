@@ -1,0 +1,21 @@
+# Large or machine-local content created by poc/setup.sh and at run time:
+# Hugging Face checkpoints (several GB)
+models/
+# packed weights, ONNX graphs, Edge app profile, server logs
+cache/
+# the cloned XDNA1 repositories + the ironenv toolchain
+repos/
+# micromamba / llvm-tools
+tools/
+__pycache__/
+*.pyc
+*.onnx
+*.onnx.data
+
+# Rust build output of the native modules
+poc/native/*/target/
+
+# your private documents (e.g. an evaluation set), never committed
+docs/private/
+# export of the public tree
+export/

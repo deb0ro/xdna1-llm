@@ -1,0 +1,20 @@
+{
+  "results": {
+    "npu+gpu": {
+      "ttft_ms_median": 116.35440000009112,
+      "decode_tok_s_median": 10.944394864115491,
+      "ms_per_position": {
+        "gpu_prefill": 1.1714468084992018,
+        "gpu_lm_head": 5.2043394906827665,
+        "npu_decoder": 48.240436170157835
+      }
+    }
+  },
+  "outputs": {
+    "npu+gpu": [
+      "The sky appears blue because of a phenomenon called Rayleigh scattering. This is a type of scattering that occurs when light interacts with particles in the atmosphere, such as molecules of air and water vapor. The blue color of the sky is caused by the scattering of shorter wavelengths of light, such as blue and violet, more than",
+      "Ocean's vastness,\nWhispers of the deep,\nPeace in waves.",
+      "One tip for learning to program is to start with a simple language and gradually move on to more complex ones. This will help you build a strong foundation in programming concepts and syntax. Additionally, it's important to practice regularly and work on solving problems to improve your problem-solving skills."
+    ]
+  }
+}

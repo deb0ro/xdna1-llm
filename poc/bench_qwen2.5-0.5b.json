@@ -1,0 +1,33 @@
+{
+  "results": {
+    "npu+gpu": {
+      "ttft_ms_median": 60.773799999878975,
+      "decode_tok_s_median": 33.461734329115835,
+      "ms_per_position": {
+        "gpu_prefill": 0.560876767684187,
+        "gpu_lm_head": 2.6248686274580084,
+        "npu_decoder": 15.465617646940718
+      }
+    },
+    "npu+cpu": {
+      "ttft_ms_median": 1170.0454000001628,
+      "decode_tok_s_median": 30.340190103932365,
+      "ms_per_position": {
+        "npu_decoder": 11.500923529442218,
+        "npu_decoder+lm_head": 20.596424509872747
+      }
+    }
+  },
+  "outputs": {
+    "npu+gpu": [
+      "The sky is blue because of the scattering of sunlight by tiny particles in the Earth's atmosphere. When sunlight enters the Earth's atmosphere, it is scattered in all directions by these tiny particles, such as water droplets, ice crystals, and tiny dust particles. The blue light is scattered more than the other colors of light",
+      "Whispers of the sea,\nWhispers of the ocean,\nSilent, vast, and deep.",
+      "One tip for learning to program is to start with the basics and gradually build up your skills. It's important to understand the fundamental concepts of programming, such as variables, data types, control structures, and functions. You can start with simple programs and gradually move on to more complex ones. Additionally, practice is key to"
+    ],
+    "npu+cpu": [
+      "The sky is blue because it reflects sunlight. When sunlight enters the Earth's atmosphere, it is scattered and scattered, and then it is absorbed by the Earth's surface. The blue light is scattered and absorbed by the Earth's surface, while the other colors of light are scattered and absorbed by the Earth's surface as well",
+      "Whispers of the sea,\nWhispers of the ocean,\nSilent, vast, and deep.",
+      "One tip for learning to program is to start with the basics and gradually build up your skills. It's important to understand the fundamental concepts of programming, such as variables, data types, control structures, and functions. Additionally, practice is key to improving your programming skills. Try to write small programs and gradually work your way"
+    ]
+  }
+}
